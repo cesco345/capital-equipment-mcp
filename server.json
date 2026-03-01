@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cesco345/capital-equipment",
+  "title": "Capital Equipment Network (CapNetEq)",
+  "description": "Search, book, and manage scientific research equipment across 500+ STEM core facilities. Discover instruments by category, location, or technique. Check real-time availability, request bookings, submit service requests, find collaborators, and track papers linked to equipment. Covers imaging, spectroscopy, chromatography, materials processing, and more.",
+  "repository": {
+    "url": "https://github.com/cesco345/capital-equipment-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "sse",
+      "url": "https://us-central1-capital-equipment-dev.cloudfunctions.net/mcpServer/mcp"
+    }
+  ]
+}
